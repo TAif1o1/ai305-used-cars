@@ -1,0 +1,184 @@
+[
+  {
+    "route": "/predict/price",
+    "case": "held-out prediction parity",
+    "status": 200,
+    "source_index": 14,
+    "request": {
+      "Year": 2017,
+      "Engine_Size": 2.0,
+      "Mileage": 20600.0,
+      "Make": "Mercedes",
+      "Type": "E",
+      "Origin": "Saudi",
+      "Color": "Grey",
+      "Options": "Full",
+      "Fuel_Type": "Gas",
+      "Gear_Type": "Automatic",
+      "Region": "Dammam"
+    },
+    "response": {
+      "currency": "SAR",
+      "prediction": 185111.9,
+      "target": "Price"
+    },
+    "actual": 210000.0
+  },
+  {
+    "route": "/predict/price",
+    "case": "omitted field",
+    "status": 400,
+    "response": {
+      "error": "Unexpected input schema.",
+      "extra": [],
+      "missing": [
+        "Year"
+      ]
+    }
+  },
+  {
+    "route": "/predict/price",
+    "case": "extra target",
+    "status": 400,
+    "response": {
+      "error": "Unexpected input schema.",
+      "extra": [
+        "Price"
+      ],
+      "missing": []
+    }
+  },
+  {
+    "route": "/predict/price",
+    "case": "out-of-range year",
+    "status": 400,
+    "response": {
+      "error": "Invalid Year. Supply a number in [1886, 2027] or null."
+    }
+  },
+  {
+    "route": "/predict/price",
+    "case": "all null",
+    "status": 400,
+    "response": {
+      "error": "Provide at least one observed feature."
+    }
+  },
+  {
+    "route": "/predict/price",
+    "case": "unseen make",
+    "status": 200,
+    "response": {
+      "currency": "SAR",
+      "prediction": 76824.5,
+      "target": "Price"
+    }
+  },
+  {
+    "route": "/predict/price",
+    "case": "missing engine",
+    "status": 200,
+    "response": {
+      "currency": "SAR",
+      "prediction": 177676.66,
+      "target": "Price"
+    }
+  },
+  {
+    "route": "/predict/price",
+    "case": "malformed JSON",
+    "status": 400,
+    "response": {
+      "error": "Supply a JSON object."
+    }
+  },
+  {
+    "route": "/predict/class",
+    "case": "held-out prediction parity",
+    "status": 200,
+    "source_index": 7,
+    "request": {
+      "Year": 2009,
+      "Engine_Size": 5.7,
+      "Mileage": 323000.0,
+      "Make": "GMC",
+      "Type": "Yukon",
+      "Origin": "Saudi",
+      "Color": "Bronze",
+      "Options": "Full",
+      "Fuel_Type": "Gas",
+      "Region": "Riyadh"
+    },
+    "response": {
+      "prediction": "Automatic",
+      "target": "Gear_Type"
+    },
+    "actual": "Automatic"
+  },
+  {
+    "route": "/predict/class",
+    "case": "omitted field",
+    "status": 400,
+    "response": {
+      "error": "Unexpected input schema.",
+      "extra": [],
+      "missing": [
+        "Year"
+      ]
+    }
+  },
+  {
+    "route": "/predict/class",
+    "case": "extra target",
+    "status": 400,
+    "response": {
+      "error": "Unexpected input schema.",
+      "extra": [
+        "Gear_Type"
+      ],
+      "missing": []
+    }
+  },
+  {
+    "route": "/predict/class",
+    "case": "out-of-range year",
+    "status": 400,
+    "response": {
+      "error": "Invalid Year. Supply a number in [1886, 2027] or null."
+    }
+  },
+  {
+    "route": "/predict/class",
+    "case": "all null",
+    "status": 400,
+    "response": {
+      "error": "Provide at least one observed feature."
+    }
+  },
+  {
+    "route": "/predict/class",
+    "case": "unseen make",
+    "status": 200,
+    "response": {
+      "prediction": "Automatic",
+      "target": "Gear_Type"
+    }
+  },
+  {
+    "route": "/predict/class",
+    "case": "missing engine",
+    "status": 200,
+    "response": {
+      "prediction": "Automatic",
+      "target": "Gear_Type"
+    }
+  },
+  {
+    "route": "/predict/class",
+    "case": "malformed JSON",
+    "status": 400,
+    "response": {
+      "error": "Supply a JSON object."
+    }
+  }
+]

@@ -1,0 +1,16 @@
+,raw_type,observed,missing,distinct_observed
+Link,str,8248,0,8228
+Make,str,8248,0,65
+Type,str,8248,0,435
+Year,int64,8248,0,55
+Origin,str,8153,95,3
+Color,str,8248,0,15
+Options,str,8139,109,3
+Engine_Size,float64,5982,2266,75
+Fuel_Type,str,8248,0,3
+Gear_Type,str,8174,74,2
+Condition,str,8248,0,1
+Mileage,int64,8248,0,2196
+Region,str,8248,0,27
+Price,str,8248,0,549
+Negotiable,bool,8248,0,2

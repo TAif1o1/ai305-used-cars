@@ -1,0 +1,60 @@
+[
+  {
+    "target": "Price",
+    "model": "SVR",
+    "features": [
+      "Year",
+      "Engine_Size",
+      "Mileage",
+      "Make",
+      "Type",
+      "Origin",
+      "Color",
+      "Options",
+      "Fuel_Type",
+      "Gear_Type",
+      "Region"
+    ],
+    "n_train": 4473,
+    "n_test": 1120,
+    "cv_score": 15934.116908561811
+  },
+  {
+    "target": "Gear_Type",
+    "model": "Random forest",
+    "features": [
+      "Year",
+      "Engine_Size",
+      "Mileage",
+      "Make",
+      "Type",
+      "Origin",
+      "Color",
+      "Options",
+      "Fuel_Type",
+      "Region"
+    ],
+    "n_train": 6477,
+    "n_test": 1628,
+    "cv_score": 0.8739158635702973
+  },
+  {
+    "target": "Options",
+    "model": "Random forest",
+    "features": [
+      "Year",
+      "Engine_Size",
+      "Mileage",
+      "Make",
+      "Type",
+      "Origin",
+      "Color",
+      "Fuel_Type",
+      "Gear_Type",
+      "Region"
+    ],
+    "n_train": 6450,
+    "n_test": 1620,
+    "cv_score": 0.5474629731518861
+  }
+]

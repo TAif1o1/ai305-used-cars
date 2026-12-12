@@ -1,0 +1,15 @@
+,count
+raw_records,8248
+raw_columns,15
+duplicate_rows,20
+duplicate_links,20
+duplicates_except_link,69
+negotiable_text,2596
+zero_prices,1
+positive_below_2000,64
+mileage_over_million,45
+train_rows,6532
+test_rows,1647
+train_groups,6334
+test_groups,1584
+cross_split_groups,0
