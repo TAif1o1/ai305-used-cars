@@ -5,7 +5,7 @@ from numbers import Real
 import joblib
 import numpy as np
 import pandas as pd
-from flask import Flask, jsonify, request
+from flask import Flask, jsonify, request, send_from_directory
 from data import MODELS, NUMERIC
 
 def create_app():
@@ -48,6 +48,10 @@ def create_app():
         if target=="Price":
             return jsonify(target=target,prediction=round(float(prediction),2),currency="SAR")
         return jsonify(target=target,prediction=str(prediction))
+
+    @app.get("/")
+    def explorer():
+        return send_from_directory(app.root_path, "AI305_Car_Explorer.html", max_age=0)
 
     @app.post("/predict/price")
     def price():
